@@ -15,6 +15,6 @@ print("Ethan:", friend5_birthday)
 
 
 new_friend_name = input("sarvesh: ")
-new_friend_birthday = input("12 march: ")
+new_friend_birthday = input("13 march: ")
 
-print("sarvesh:", "-", 12 march")
+print("sarvesh:", "-", 13 march")
